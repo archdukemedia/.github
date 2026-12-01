@@ -65,6 +65,12 @@ All three apps come from the Arch-Duke Media apt repository, so new versions arr
 
 **Works on:** Zorin OS 18, Ubuntu 24.04 or newer, Linux Mint 22 or newer, and Debian 13 or newer, on 64-bit PCs (amd64).
 
+### The easy way: download and open
+
+Download **[theatre.deb](https://archdukemedia.github.io/apt/theatre.deb)**, **[herald.deb](https://archdukemedia.github.io/apt/herald.deb)** or **[merchant.deb](https://archdukemedia.github.io/apt/merchant.deb)** (always the newest version), open it, and click **Install** in the Software app. Installing any one of them adds the Arch-Duke Media repository, so it updates with the rest of your system. After that, the other apps are in GNOME Software and KDE Discover too, with screenshots: search for them by name.
+
+### Or add the repository yourself
+
 **1. Add the repository** (once):
 
 ```bash
@@ -74,19 +80,13 @@ sudo wget -qO /etc/apt/sources.list.d/archdukemedia.sources https://archdukemedi
 sudo apt update
 ```
 
-**2. Install Theatre:**
-
-```bash
-sudo apt install theatre
-```
-
-Want to watch on your TV as well? Add Herald, and Merchant if you like:
+**2. Install the apps you want:**
 
 ```bash
 sudo apt install theatre herald merchant
 ```
 
-Then open them from your app grid.
+Then open them from your app grid, or install them from GNOME Software or KDE Discover, where they now show up like any other app.
 
 <details>
 <summary>About the signing key, and removing the repository</summary>
